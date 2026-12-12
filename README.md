@@ -1,5 +1,7 @@
 # llm-error-atlas
 
+[![Powered by Ezkielyna API](https://ezkielyna.store/badge/powered-by-ezkielyna.svg)](https://ezkielyna.store/)
+
 Paste an LLM API error and get back what caused it, whether a retry will help, and how to fix it.
 
 `llm-error-atlas` is three things in one repo:
